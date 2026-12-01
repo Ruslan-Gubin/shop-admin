@@ -17,11 +17,7 @@ export const LogoutButton = (props: Props) => {
 
   const handleLogout = () => {
     transition(() => {
-      props.logoutAction().then((response) => {
-        if (response.status === "success") {
-          setOpenLogoutModal(false);
-        }
-      });
+      props.logoutAction().finally(() => setOpenLogoutModal(false));
     });
   };
 
