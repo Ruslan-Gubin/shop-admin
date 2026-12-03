@@ -1,6 +1,6 @@
 {
   "node": {
-    "003bc4bee2572f6e8f8aaf7916b66cabaf536522d5": {
+    "00550290862078992e286e189abab3286dabd29cf9": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00b6d10a3a9edb62cfb8816611d444ec8ee0288aae": {
+    "006fe3ce0b5b2ab4c5af5645060f547d012b8097af": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -24,7 +24,7 @@
       "exportedName": "fetchConnect",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00b9eee43f49c1e779e6239984acb5096851217ade": {
+    "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -36,7 +36,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60b529c786a2f3d538fb3b5d51c157bd006c96367c": {
+    "60ee5dcb39883c7ec4df3eec37da02a5c02c92eff2": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -48,7 +48,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "40040eedc272852e43f5f0fd215e5684c09a240a43": {
+    "405fa3903af343343bf5429d60416a18b56711d87b": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -60,7 +60,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "408aa9118053e7e9eb4550ce8524df7ffc3de8e61d": {
+    "4088a5cf056259812593ecf5ef762b440eeef1e8fd": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -72,7 +72,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "4017bb5deff10d47b55808939875708d098d643798": {
+    "403ea2d0a42fb66057972fdb506f6e18a067047341": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -84,7 +84,7 @@
       "exportedName": "default",
       "filename": "code/projects/front/shop-admin/src/app/product/page.tsx"
     },
-    "40a495ba993e693349ec89c2aac5a3d32fa9425d0e": {
+    "406ba20601dec14c6c39d6bdfd36a463107c3f3c5e": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -96,7 +96,7 @@
       "exportedName": "$$RSC_SERVER_ACTION_0",
       "filename": "code/projects/front/shop-admin/src/app/product/page.tsx"
     },
-    "00cef2248cfe0a92f97841e868075dc5656a8073ea": {
+    "00e067a4f63be9ec23be96c5f31c766ad093a065cc": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -108,55 +108,7 @@
       "exportedName": "fetchProductFormData",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40029bad77dc0ced252b76da143be2356b9a4038fb": {
-      "workers": {
-        "app/product/page": {
-          "moduleId": 91214,
-          "async": false,
-          "exportedName": "getRecordAction",
-          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-        }
-      },
-      "exportedName": "getRecordAction",
-      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-    },
-    "40364ce3883152c32d7e1c52af71ece77f5679617a": {
-      "workers": {
-        "app/product/page": {
-          "moduleId": 91214,
-          "async": false,
-          "exportedName": "deleteProductPriceAction",
-          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-        }
-      },
-      "exportedName": "deleteProductPriceAction",
-      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-    },
-    "40743a93e2e30b59278d5dc41fdf6570b03ff85e17": {
-      "workers": {
-        "app/product/page": {
-          "moduleId": 91214,
-          "async": false,
-          "exportedName": "applyCategorySuggestionAction",
-          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-        }
-      },
-      "exportedName": "applyCategorySuggestionAction",
-      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-    },
-    "4086325638d2c1c4f804479c54000bd9c50291ea69": {
-      "workers": {
-        "app/product/page": {
-          "moduleId": 91214,
-          "async": false,
-          "exportedName": "deleteProductAction",
-          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-        }
-      },
-      "exportedName": "deleteProductAction",
-      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
-    },
-    "409739e6e813eb4a701636f47cf62b5931b1d815f6": {
+    "4005fb1d1b2be4dd9b07c35975ea2e8b9297d9249a": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -168,7 +120,19 @@
       "exportedName": "fetchProductFormEditData",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40c0a1908f1a0d71217a8f57f6aa049201ae472bf0": {
+    "4020ca4a89c6f68a798a82cff883fa3b28289a7b02": {
+      "workers": {
+        "app/product/page": {
+          "moduleId": 91214,
+          "async": false,
+          "exportedName": "deleteProductPriceAction",
+          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+        }
+      },
+      "exportedName": "deleteProductPriceAction",
+      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+    },
+    "404e1dda7d3e33fdcc8dc88223ed01041369050abf": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -180,31 +144,31 @@
       "exportedName": "createPhotoAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40c4d9ea09dab8f1f0ed6f205a293337f64c1e580a": {
+    "40698c06e1323d5e2ee6892fdffd777c0492abfafb": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
           "async": false,
-          "exportedName": "createProductPriceAction",
+          "exportedName": "getRecordAction",
           "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
         }
       },
-      "exportedName": "createProductPriceAction",
+      "exportedName": "getRecordAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40c82b31c3b8150c62b89ffab3abf146ad110bc6fa": {
+    "406dd32ad32aa97a959489ba87f5701c2a3dd0023e": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
           "async": false,
-          "exportedName": "deletePhotoAction",
+          "exportedName": "applyCategorySuggestionAction",
           "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
         }
       },
-      "exportedName": "deletePhotoAction",
+      "exportedName": "applyCategorySuggestionAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40cc0945dbb8f6e12197eec5ec4e5529b8167c7c81": {
+    "407864c29f54120c24de32a8a83cb1acbe42f85f7c": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -216,7 +180,19 @@
       "exportedName": "uploadPhotoAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "40fefe5812d6e125caaddc4b542fa59808f85ac0e9": {
+    "408f8b92b1b17f767b2a7f6f8d5ffc3e20942f9141": {
+      "workers": {
+        "app/product/page": {
+          "moduleId": 91214,
+          "async": false,
+          "exportedName": "deleteProductAction",
+          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+        }
+      },
+      "exportedName": "deleteProductAction",
+      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+    },
+    "409ffda2e138550afcd51773018fd016a6c522f05b": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -228,7 +204,31 @@
       "exportedName": "fetchProduct",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "603daf5b5c909c290d0227c2841954a4d33b0c8503": {
+    "40ab45d7ace6e4d0823ae063b88662a43484c327b6": {
+      "workers": {
+        "app/product/page": {
+          "moduleId": 91214,
+          "async": false,
+          "exportedName": "createProductPriceAction",
+          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+        }
+      },
+      "exportedName": "createProductPriceAction",
+      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+    },
+    "40f9e13d50ada3109c4ff0c7db1a09c6616b706961": {
+      "workers": {
+        "app/product/page": {
+          "moduleId": 91214,
+          "async": false,
+          "exportedName": "deletePhotoAction",
+          "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+        }
+      },
+      "exportedName": "deletePhotoAction",
+      "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
+    },
+    "60e01493f1a557bc2abdd19115610ad6c4b76fa792": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -240,7 +240,7 @@
       "exportedName": "editProductPriceAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "604121cddf781a71a641e67fe7d99de2675cad3415": {
+    "60f1502dc3ec4525812c4fa85bd37ea0e49584ac47": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
@@ -252,7 +252,7 @@
       "exportedName": "changePositionPhotoAction",
       "filename": "code/projects/front/shop-admin/src/app/product/action.ts"
     },
-    "7010e4412c1b1ee9ccaa5ef5ac20892aa93671a925": {
+    "7075560587c4f170cb2d612b78a6ec56431e84913a": {
       "workers": {
         "app/product/page": {
           "moduleId": 91214,
