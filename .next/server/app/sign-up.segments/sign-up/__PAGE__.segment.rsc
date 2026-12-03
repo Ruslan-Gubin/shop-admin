@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[76210,["/_next/static/chunks/3pf5r4s8-gj31.js","/_next/static/chunks/2l0r-qwnlv19s.js","/_next/static/chunks/1_1mqs_8iddr3.js","/_next/static/chunks/0ue1hmqm-8w0q.js"],"SignupForm"]
-4:I[41417,["/_next/static/chunks/3pf5r4s8-gj31.js","/_next/static/chunks/2l0r-qwnlv19s.js","/_next/static/chunks/1_1mqs_8iddr3.js"],"OutletBoundary"]
+2:I[76210,["/admin/_next/static/chunks/1qijk7x59wkn1.js","/admin/_next/static/chunks/2l0r-qwnlv19s.js","/admin/_next/static/chunks/1_1mqs_8iddr3.js","/admin/_next/static/chunks/0ue1hmqm-8w0q.js"],"SignupForm"]
+4:I[41417,["/admin/_next/static/chunks/1qijk7x59wkn1.js","/admin/_next/static/chunks/2l0r-qwnlv19s.js","/admin/_next/static/chunks/1_1mqs_8iddr3.js"],"OutletBoundary"]
 5:"$Sreact.suspense"
-:HL["/_next/static/chunks/0bsmzi8zp9sxh.css","style"]
-3:{"id":"601dbb9079a7072127fffc8852e2da202195720557","bound":null}
+:HL["/admin/_next/static/chunks/0bsmzi8zp9sxh.css","style"]
+3:{"id":"601ef5a6cdb857a793f4c0011a44938bc1f841c9ae","bound":null}
 7:[]
-0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"Signup-module__bh4goq__signupWrapper","children":["$","$L2",null,{"submitSignupAction":"$h3"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0bsmzi8zp9sxh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ue1hmqm-8w0q.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W7","buildId":"DbO9L9i3oJaKAfGWgXG0l"}
+0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"Signup-module__bh4goq__signupWrapper","children":["$","$L2",null,{"submitSignupAction":"$h3"}]}],[["$","link","0",{"rel":"stylesheet","href":"/admin/_next/static/chunks/0bsmzi8zp9sxh.css","precedence":"next"}],["$","script","script-0",{"src":"/admin/_next/static/chunks/0ue1hmqm-8w0q.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W7","buildId":"zoa1vGXV8JWXNlv2TrPMj"}
 6:null
