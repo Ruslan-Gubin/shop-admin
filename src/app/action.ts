@@ -8,10 +8,6 @@ import type { QuestionModel } from "./product-questions/action";
 import type { ReviewModel } from "./product-reviews/action";
 import type { TransferModel } from "./transfer/action";
 
-export const fetchConnect = async () => {
-  return await fetchService.get<null>({ url: "connect" });
-};
-
 export const fetchNotificationHeader = async () => {
   return await fetchService.fetchChain<
     [

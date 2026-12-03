@@ -12,18 +12,6 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "006fe3ce0b5b2ab4c5af5645060f547d012b8097af": {
-      "workers": {
-        "app/product/edit/[id]/page": {
-          "moduleId": 76655,
-          "async": false,
-          "exportedName": "fetchConnect",
-          "filename": "code/projects/front/shop-admin/src/app/action.ts"
-        }
-      },
-      "exportedName": "fetchConnect",
-      "filename": "code/projects/front/shop-admin/src/app/action.ts"
-    },
     "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
       "workers": {
         "app/product/edit/[id]/page": {
