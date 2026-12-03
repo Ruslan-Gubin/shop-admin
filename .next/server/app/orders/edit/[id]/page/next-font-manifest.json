@@ -1,0 +1,14 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/code/projects/front/shop-admin/src/app/orders/edit/[id]/page": [
+      "static/media/Roboto_Black-s.p.3t21yi8qijwxz.ttf",
+      "static/media/Roboto_Bold-s.p.1eccbop9l-d8t.ttf",
+      "static/media/Roboto_Light-s.p.1_0t-x-14ndnb.ttf",
+      "static/media/Roboto_Medium-s.p.22hezz_91dz1c.ttf",
+      "static/media/Roboto_Regular-s.p.2zolmh9rru9br.ttf"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

@@ -1,0 +1,149 @@
+{
+  "node": {
+    "004e913eb91dea4c44a40bb10edf82336a6a94a412": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00b49a3ea9ab96d4900d5b9838fb609f2e2ea32833": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e55de6844711a0a19cc43c95b00ee37ef16d9580": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "fetchConnect",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchConnect",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "602a053e6276799eb64e7c0b6a4db01852fda14bdb": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "40158d0af60614c7444286edd8201c18becb49a2e6": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "40c6ecef07d0bffdc3fa41fe2342af302aa46a6550": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "40bb3311ab7a11c90f19fe5653eecfde53f379bd6c": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "default",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/page.tsx"
+        }
+      },
+      "exportedName": "default",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/page.tsx"
+    },
+    "40416636336ae2ce5094023a6b9a975987baa7438e": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "fetchOrderEditPage",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+        }
+      },
+      "exportedName": "fetchOrderEditPage",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+    },
+    "40a48888f20ebcd38917c6176bec99ba1ccbb910b5": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "changeOrderStatusAction",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+        }
+      },
+      "exportedName": "changeOrderStatusAction",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+    },
+    "40bc542909aab25d3af9503f60e1691ccfbfb53677": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "forcedShortageAction",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+        }
+      },
+      "exportedName": "forcedShortageAction",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+    },
+    "606b1eaf363c36c3580ee2466817a6e1a638cd46cc": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "cancelOrderAction",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+        }
+      },
+      "exportedName": "cancelOrderAction",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+    },
+    "60e522c4f710fd7b54c97ff43212f505490f922249": {
+      "workers": {
+        "app/orders/edit/[id]/page": {
+          "moduleId": 97164,
+          "async": false,
+          "exportedName": "updateShortageAction",
+          "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+        }
+      },
+      "exportedName": "updateShortageAction",
+      "filename": "code/projects/front/shop-admin/src/app/orders/edit/[id]/action.ts"
+    }
+  },
+  "edge": {}
+}
