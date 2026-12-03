@@ -170,7 +170,11 @@ export const LayoutLeftSide = () => {
     <>
       <div className={styles.navigateLogoContainer}>
         <Link href={"/"}>
-          <MainImage src={"/assets/logo.png"} alt="Logo image" classContainer={styles.logoImage} />
+          <MainImage
+            src={"/admin/assets/logo.png"}
+            alt="Logo image"
+            classContainer={styles.logoImage}
+          />
         </Link>
       </div>
       <nav className={styles.navigateMenuNav}>
