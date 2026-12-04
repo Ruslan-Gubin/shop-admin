@@ -1,18 +1,6 @@
 {
   "node": {
-    "004d6055d44e03dbfac41ebb65458ea79e1c17bfb9": {
-      "workers": {
-        "app/search-queries/page": {
-          "moduleId": 35215,
-          "async": false,
-          "exportedName": "logoutAction",
-          "filename": "code/projects/front/shop-admin/src/app/action.ts"
-        }
-      },
-      "exportedName": "logoutAction",
-      "filename": "code/projects/front/shop-admin/src/app/action.ts"
-    },
-    "00f96704fc274a47bdfefe4221cfe611abb1157e7b": {
+    "000b5f0b5f6329d39e647377720a5bdefdcb698f38": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -24,7 +12,19 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60b17bbb7e9022c08208c09d08c9083827d50f1c03": {
+    "00bb2933e65491d0925f7a0377cb59ae326c560d78": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "608200be3a699ac1fd3ec99296eb1f15463c89232e": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "40ca03c38e6773b8c67c891f4af7c6696ed615278f": {
+    "40ed27c199d7d4d6978ec4c055214dce0627d361d2": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "40c6d29ed8dd05c2b2ef237e21c0734efc243cf04a": {
+    "4022e8420925b7c55fdf8695811591a100ee8b528f": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -60,19 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "400fc34f1a07a2fdc5329151fa64d63e906f46473c": {
-      "workers": {
-        "app/search-queries/page": {
-          "moduleId": 35215,
-          "async": false,
-          "exportedName": "$$RSC_SERVER_ACTION_0",
-          "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
-        }
-      },
-      "exportedName": "$$RSC_SERVER_ACTION_0",
-      "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
-    },
-    "40a114b00f746d32468f8b76b64dc5dfd8467ca7da": {
+    "4029370dd5fe21f7f3787010370d59804444566613": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -84,7 +72,19 @@
       "exportedName": "default",
       "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
     },
-    "40815982f0fbed2fb83a66978deaf9da66fb6c50d3": {
+    "40db32f9f233f451bb94560284743fc0155ddb4349": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+    },
+    "4041a3d32ff32e9da6508f343d2db2af4dd67fa23b": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,
@@ -96,7 +96,7 @@
       "exportedName": "deleteSearchQueryAction",
       "filename": "code/projects/front/shop-admin/src/app/search-queries/action.ts"
     },
-    "70c654e9f03bdf86c1a56b646664da3c695a96b63d": {
+    "703282ab59fc1cc8a946cf00ac75a3f2ea1847432e": {
       "workers": {
         "app/search-queries/page": {
           "moduleId": 35215,

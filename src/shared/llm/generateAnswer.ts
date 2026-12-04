@@ -67,7 +67,6 @@ export const generateAnswer = async <T>(
       if (!Object.hasOwn(json, "answer")) throw emptyAnswerErrorText;
 
       modelSaveStatistics(currentModel, "success-model-statistics");
-      console.log(`Ответ unoRouter модели: ${currentModel}`);
 
       return json;
     })
