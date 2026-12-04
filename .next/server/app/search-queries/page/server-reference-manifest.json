@@ -1,0 +1,113 @@
+{
+  "node": {
+    "00db7106f7fbb73a0e4f7d8096ae78e807c59a8e08": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e6136b116f5b6eb2865d9e46d6676fde1128c447": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "604165ed0aa47c5f42c29ab6985af612f996b599ff": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "409e5225f8278c967b815717a0aa8ff6636070db57": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "406632a74b5d9672db03298cfde206cf80e5996da2": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "405101f184224f5ec2e805a5f923b29fc18e75fe07": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "default",
+          "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+        }
+      },
+      "exportedName": "default",
+      "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+    },
+    "40f1f7df7eb58198e0a0d6b1d1395f959407020edc": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "code/projects/front/shop-admin/src/app/search-queries/page.tsx"
+    },
+    "405527f2a6171851cd2065589fa784aba77c2a0ca4": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "deleteSearchQueryAction",
+          "filename": "code/projects/front/shop-admin/src/app/search-queries/action.ts"
+        }
+      },
+      "exportedName": "deleteSearchQueryAction",
+      "filename": "code/projects/front/shop-admin/src/app/search-queries/action.ts"
+    },
+    "706d2edb84a6934b96d81e64815ee4e51e67574422": {
+      "workers": {
+        "app/search-queries/page": {
+          "moduleId": 35215,
+          "async": false,
+          "exportedName": "fetchSearchQueries",
+          "filename": "code/projects/front/shop-admin/src/app/search-queries/action.ts"
+        }
+      },
+      "exportedName": "fetchSearchQueries",
+      "filename": "code/projects/front/shop-admin/src/app/search-queries/action.ts"
+    }
+  },
+  "edge": {}
+}

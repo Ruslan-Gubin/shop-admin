@@ -1,0 +1,137 @@
+{
+  "node": {
+    "00db7106f7fbb73a0e4f7d8096ae78e807c59a8e08": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e6136b116f5b6eb2865d9e46d6676fde1128c447": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "604165ed0aa47c5f42c29ab6985af612f996b599ff": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "409e5225f8278c967b815717a0aa8ff6636070db57": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "406632a74b5d9672db03298cfde206cf80e5996da2": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "60f98e472c6cb563bf18d98b9108d867a3c69ff994": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/page.tsx"
+    },
+    "003e14658f77b1a631a9ccb3523542cb1fc3485ada": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchIncomeFormData",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+        }
+      },
+      "exportedName": "fetchIncomeFormData",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+    },
+    "40331c6ca592bd92883d4be9f744966fda9acb624c": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "searchProductsByCodeAction",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+        }
+      },
+      "exportedName": "searchProductsByCodeAction",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+    },
+    "408547c749ac6aaa2734838e09e7e58838e8d0d97e": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchProductPrices",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+        }
+      },
+      "exportedName": "fetchProductPrices",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+    },
+    "409c990c6081e85d19bb24d2c8b5a388d54311d06a": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "submitIncomeAction",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+        }
+      },
+      "exportedName": "submitIncomeAction",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+    },
+    "40a15da43bf1897c558d8b49096e6f5c09593cd89d": {
+      "workers": {
+        "app/receipts/create/page": {
+          "moduleId": 94021,
+          "async": false,
+          "exportedName": "fetchProductsByCategoryAction",
+          "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+        }
+      },
+      "exportedName": "fetchProductsByCategoryAction",
+      "filename": "code/projects/front/shop-admin/src/app/receipts/create/action.ts"
+    }
+  },
+  "edge": {}
+}

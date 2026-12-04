@@ -1,0 +1,89 @@
+{
+  "node": {
+    "00db7106f7fbb73a0e4f7d8096ae78e807c59a8e08": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e6136b116f5b6eb2865d9e46d6676fde1128c447": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "604165ed0aa47c5f42c29ab6985af612f996b599ff": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "409e5225f8278c967b815717a0aa8ff6636070db57": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "406632a74b5d9672db03298cfde206cf80e5996da2": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "404739f78d2255021df0c86e835dcd4c870ef94b96": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "createTransferOrderToOrderAction",
+          "filename": "code/projects/front/shop-admin/src/app/transfer/stock-to-stock/[order_id]/action.ts"
+        }
+      },
+      "exportedName": "createTransferOrderToOrderAction",
+      "filename": "code/projects/front/shop-admin/src/app/transfer/stock-to-stock/[order_id]/action.ts"
+    },
+    "4074d604d73beaef38fec43c0edf95bb1f66a2f129": {
+      "workers": {
+        "app/transfer/stock-to-stock/[order_id]/page": {
+          "moduleId": 47414,
+          "async": false,
+          "exportedName": "fetchTransferStockToStock",
+          "filename": "code/projects/front/shop-admin/src/app/transfer/stock-to-stock/[order_id]/action.ts"
+        }
+      },
+      "exportedName": "fetchTransferStockToStock",
+      "filename": "code/projects/front/shop-admin/src/app/transfer/stock-to-stock/[order_id]/action.ts"
+    }
+  },
+  "edge": {}
+}

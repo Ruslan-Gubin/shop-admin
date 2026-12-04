@@ -1,0 +1,149 @@
+{
+  "node": {
+    "00db7106f7fbb73a0e4f7d8096ae78e807c59a8e08": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e6136b116f5b6eb2865d9e46d6676fde1128c447": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "604165ed0aa47c5f42c29ab6985af612f996b599ff": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "409e5225f8278c967b815717a0aa8ff6636070db57": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "406632a74b5d9672db03298cfde206cf80e5996da2": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "4018174149caf9bfc597845a581796ceae87f2a514": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/page.tsx"
+    },
+    "40b5dc5d034b94d86a4898db968bd6784ac7d3eccd": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "default",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/page.tsx"
+        }
+      },
+      "exportedName": "default",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/page.tsx"
+    },
+    "402c380f24804b81d0e62d61771c0b46882f1c71bd": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchProductReviewEdit",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+        }
+      },
+      "exportedName": "fetchProductReviewEdit",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+    },
+    "409180cfc184814e1c9c81b5d80f5b501e440da9e8": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchProductReview",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+        }
+      },
+      "exportedName": "fetchProductReview",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+    },
+    "40e5fdac74925161787d4ba40a2ce7d022831f5d9e": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "deleteProductReviewAction",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+        }
+      },
+      "exportedName": "deleteProductReviewAction",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+    },
+    "6017fde4eb20d69a790757afab1ee84f86a9753d54": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "answerProductReviewAction",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+        }
+      },
+      "exportedName": "answerProductReviewAction",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+    },
+    "60cb97dda7db9aea92e8d666623b434ec85da80117": {
+      "workers": {
+        "app/product-reviews/page": {
+          "moduleId": 17493,
+          "async": false,
+          "exportedName": "fetchProductReviews",
+          "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+        }
+      },
+      "exportedName": "fetchProductReviews",
+      "filename": "code/projects/front/shop-admin/src/app/product-reviews/action.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,149 @@
+{
+  "node": {
+    "00db7106f7fbb73a0e4f7d8096ae78e807c59a8e08": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "00e6136b116f5b6eb2865d9e46d6676fde1128c447": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "logoutAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "logoutAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "604165ed0aa47c5f42c29ab6985af612f996b599ff": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "fetchReverseAction",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchReverseAction",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "409e5225f8278c967b815717a0aa8ff6636070db57": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "baseFetch",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+        }
+      },
+      "exportedName": "baseFetch",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
+    },
+    "406632a74b5d9672db03298cfde206cf80e5996da2": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "fetchRefreshToken",
+          "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+        }
+      },
+      "exportedName": "fetchRefreshToken",
+      "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
+    },
+    "406504b0c389e969d4c13b54bc729770eae5e1b846": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "default",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/page.tsx"
+        }
+      },
+      "exportedName": "default",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/page.tsx"
+    },
+    "40f18fb7b054abdf74bf45d039ebb61daacaa7ab35": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/page.tsx"
+    },
+    "406d3e1f4b98f37ca4f201c3356e1891f2764cdb9a": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "deletePromotionAction",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+        }
+      },
+      "exportedName": "deletePromotionAction",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+    },
+    "40d56af0f005f9e077213f01b2d8e57e6348ff1b2d": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "fetchPromotion",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+        }
+      },
+      "exportedName": "fetchPromotion",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+    },
+    "60417d40fadcd064ee3c2125e5ff3cb0857f5c0b8f": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "fetchPromotions",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+        }
+      },
+      "exportedName": "fetchPromotions",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+    },
+    "60a185713720a6ac74756ae39354fc99b95128a149": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "createPromotionAction",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+        }
+      },
+      "exportedName": "createPromotionAction",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+    },
+    "60ee598f69e164194dd9e89b10fde985bd8bc8edec": {
+      "workers": {
+        "app/promotions/page": {
+          "moduleId": 8785,
+          "async": false,
+          "exportedName": "updatePromotionAction",
+          "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+        }
+      },
+      "exportedName": "updatePromotionAction",
+      "filename": "code/projects/front/shop-admin/src/app/promotions/action.ts"
+    }
+  },
+  "edge": {}
+}
