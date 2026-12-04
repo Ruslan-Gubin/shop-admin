@@ -1,6 +1,6 @@
 {
   "node": {
-    "00550290862078992e286e189abab3286dabd29cf9": {
+    "001a231ab9b425d66b1690807f2dcbded90ba01930": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
+    "00d67805b22214dacb81d4a60dc8f74ffdd26e87c8": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -24,7 +24,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60ee5dcb39883c7ec4df3eec37da02a5c02c92eff2": {
+    "60bb3aed6680f040e6f33d184e5d1032b1037f9db5": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "405fa3903af343343bf5429d60416a18b56711d87b": {
+    "4014f502f6a5b62e0650a922b4e95e099a28451e7f": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "4088a5cf056259812593ecf5ef762b440eeef1e8fd": {
+    "402777d50bd671fdb556beca40785bfcd75a873865": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -60,7 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "403d63c5c950d9ed5b4cef116f69b3e8f606cb4ced": {
+    "4031a21c86942c43c9d12d08de3978fb79ad42c119": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -72,7 +72,7 @@
       "exportedName": "default",
       "filename": "code/projects/front/shop-admin/src/app/warehouses/page.tsx"
     },
-    "405c1ebbab1931bb61ae0a1ba5d169cdaf8b1e45bc": {
+    "40478e3b95e028909b1b237efd875e00152e7ad63b": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -84,19 +84,7 @@
       "exportedName": "$$RSC_SERVER_ACTION_0",
       "filename": "code/projects/front/shop-admin/src/app/warehouses/page.tsx"
     },
-    "4023a98d17c626c5671fcad99efca41a20a6df4d56": {
-      "workers": {
-        "app/warehouses/page": {
-          "moduleId": 12534,
-          "async": false,
-          "exportedName": "$$RSC_SERVER_ACTION_0",
-          "filename": "code/projects/front/shop-admin/src/app/warehouses/action.ts"
-        }
-      },
-      "exportedName": "$$RSC_SERVER_ACTION_0",
-      "filename": "code/projects/front/shop-admin/src/app/warehouses/action.ts"
-    },
-    "404891c1698ff05df5c3bf6383b62a5a1add565bc6": {
+    "40add93c89a5aac1fda655c5792497cb9b30e13c81": {
       "workers": {
         "app/warehouses/page": {
           "moduleId": 12534,
@@ -106,6 +94,18 @@
         }
       },
       "exportedName": "$$RSC_SERVER_ACTION_1",
+      "filename": "code/projects/front/shop-admin/src/app/warehouses/action.ts"
+    },
+    "40e5ea415df0350eae17dd03712e8b23c60808c057": {
+      "workers": {
+        "app/warehouses/page": {
+          "moduleId": 12534,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "code/projects/front/shop-admin/src/app/warehouses/action.ts"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
       "filename": "code/projects/front/shop-admin/src/app/warehouses/action.ts"
     }
   },

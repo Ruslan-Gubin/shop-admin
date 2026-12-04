@@ -1,6 +1,6 @@
 {
   "node": {
-    "00550290862078992e286e189abab3286dabd29cf9": {
+    "001a231ab9b425d66b1690807f2dcbded90ba01930": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
+    "00d67805b22214dacb81d4a60dc8f74ffdd26e87c8": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -24,7 +24,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60ee5dcb39883c7ec4df3eec37da02a5c02c92eff2": {
+    "60bb3aed6680f040e6f33d184e5d1032b1037f9db5": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "405fa3903af343343bf5429d60416a18b56711d87b": {
+    "4014f502f6a5b62e0650a922b4e95e099a28451e7f": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "4088a5cf056259812593ecf5ef762b440eeef1e8fd": {
+    "402777d50bd671fdb556beca40785bfcd75a873865": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -60,7 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "402e6270f4cb069ac77a0f2cf9bd1908c997840dd6": {
+    "402b85b9ca93b75ce54b5bd580b15d1c14c6aa44e3": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -72,55 +72,7 @@
       "exportedName": "default",
       "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/page.tsx"
     },
-    "401f6e27bac751018b33dcade5d0cf1d3b104dda17": {
-      "workers": {
-        "app/price-auto-fill/page": {
-          "moduleId": 56076,
-          "async": false,
-          "exportedName": "fetchRange",
-          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-        }
-      },
-      "exportedName": "fetchRange",
-      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-    },
-    "4070fb26f3335d286580b4f63dccb769b3b13aa1c9": {
-      "workers": {
-        "app/price-auto-fill/page": {
-          "moduleId": 56076,
-          "async": false,
-          "exportedName": "deleteRangeAction",
-          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-        }
-      },
-      "exportedName": "deleteRangeAction",
-      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-    },
-    "408f78aff0a33edf7481d7b96483422ecdcd9fb092": {
-      "workers": {
-        "app/price-auto-fill/page": {
-          "moduleId": 56076,
-          "async": false,
-          "exportedName": "deletePriceFillAction",
-          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-        }
-      },
-      "exportedName": "deletePriceFillAction",
-      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-    },
-    "40bf3a8fb393739a052ff8c51f11b452a675bc0e53": {
-      "workers": {
-        "app/price-auto-fill/page": {
-          "moduleId": 56076,
-          "async": false,
-          "exportedName": "fetchPriceAutoFillPageData",
-          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-        }
-      },
-      "exportedName": "fetchPriceAutoFillPageData",
-      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
-    },
-    "40fbbcdc0b880b7aaaef60b64dfaa8e492a841bddb": {
+    "400a8b5210caa031808220af6a126398812a2a460e": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -132,31 +84,55 @@
       "exportedName": "fetchRanges",
       "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
     },
-    "603d599288cadebe5cafb9c57c675b0b3c7e62cc49": {
+    "40184f857c2388ad85afacd1c265365e93dc4f7202": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
           "async": false,
-          "exportedName": "updateRangeAction",
+          "exportedName": "fetchRange",
           "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
         }
       },
-      "exportedName": "updateRangeAction",
+      "exportedName": "fetchRange",
       "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
     },
-    "6043877e1f23264d33ccb585f2b68807f7a4fcbaef": {
+    "401c9b6e1ef3928011b8c6939a23886c495a0e98ab": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
           "async": false,
-          "exportedName": "createRangeAction",
+          "exportedName": "deleteRangeAction",
           "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
         }
       },
-      "exportedName": "createRangeAction",
+      "exportedName": "deleteRangeAction",
       "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
     },
-    "60a50910a28c37c4c860e76ac51a8fdbac0d63bfaa": {
+    "40cd00bade5fdb9ed151ffce3811b2572818c6d2a8": {
+      "workers": {
+        "app/price-auto-fill/page": {
+          "moduleId": 56076,
+          "async": false,
+          "exportedName": "fetchPriceAutoFillPageData",
+          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+        }
+      },
+      "exportedName": "fetchPriceAutoFillPageData",
+      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+    },
+    "40deaed58e285d3ed9f040bacda66fd5acc769785f": {
+      "workers": {
+        "app/price-auto-fill/page": {
+          "moduleId": 56076,
+          "async": false,
+          "exportedName": "deletePriceFillAction",
+          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+        }
+      },
+      "exportedName": "deletePriceFillAction",
+      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+    },
+    "606bdb9ca8b3e9cee16f4aed34c4dd1cec4d7c3e8c": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,
@@ -168,7 +144,31 @@
       "exportedName": "updatePriceFillAction",
       "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
     },
-    "707959c59da264818245afcb2c2425c15f676ef71d": {
+    "60c06f8bb614189e2625cc1552a8b4a0467e91b10b": {
+      "workers": {
+        "app/price-auto-fill/page": {
+          "moduleId": 56076,
+          "async": false,
+          "exportedName": "updateRangeAction",
+          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+        }
+      },
+      "exportedName": "updateRangeAction",
+      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+    },
+    "60e55f09647e03926168a244874ad860651b61ded0": {
+      "workers": {
+        "app/price-auto-fill/page": {
+          "moduleId": 56076,
+          "async": false,
+          "exportedName": "createRangeAction",
+          "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+        }
+      },
+      "exportedName": "createRangeAction",
+      "filename": "code/projects/front/shop-admin/src/app/price-auto-fill/action.ts"
+    },
+    "703821e9ce7921847500af3748bb02e5739ab16eb2": {
       "workers": {
         "app/price-auto-fill/page": {
           "moduleId": 56076,

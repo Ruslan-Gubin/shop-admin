@@ -1,6 +1,6 @@
 {
   "node": {
-    "00550290862078992e286e189abab3286dabd29cf9": {
+    "001a231ab9b425d66b1690807f2dcbded90ba01930": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
+    "00d67805b22214dacb81d4a60dc8f74ffdd26e87c8": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -24,7 +24,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60ee5dcb39883c7ec4df3eec37da02a5c02c92eff2": {
+    "60bb3aed6680f040e6f33d184e5d1032b1037f9db5": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "405fa3903af343343bf5429d60416a18b56711d87b": {
+    "4014f502f6a5b62e0650a922b4e95e099a28451e7f": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "4088a5cf056259812593ecf5ef762b440eeef1e8fd": {
+    "402777d50bd671fdb556beca40785bfcd75a873865": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -60,7 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "00113b1f0d231ba2dabfe6368e71ac79bcfe2554db": {
+    "0011f4b82e30caa96a8c051bab1eef335a21d3c3b9": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -72,7 +72,7 @@
       "exportedName": "getUnoRouterApiKey",
       "filename": "code/projects/front/shop-admin/src/app/product/generate-product/action.ts"
     },
-    "40d5dbc968530212cf8cb198379850b59cd105c5d1": {
+    "4007eb386f128b7d100d41724d3825d99e16e08239": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -84,7 +84,7 @@
       "exportedName": "parseDuckDuckGo",
       "filename": "code/projects/front/shop-admin/src/app/product/generate-product/action.ts"
     },
-    "60da9349810b7593c9f04c2ea4a0066ad149395f98": {
+    "60f607042c3b7c08df052e09632f1955e91f273c2d": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -96,7 +96,7 @@
       "exportedName": "promptNoBarcodeProduct",
       "filename": "code/projects/front/shop-admin/src/app/product/generate-product/promptNoBarcodeProduct.ts"
     },
-    "70f5381eeb2f65bf82227d9542d375c358fcac0089": {
+    "70f4c7d7285b517a4859a803871b8c907e96e95a8e": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -108,7 +108,7 @@
       "exportedName": "promptSearchProduct",
       "filename": "code/projects/front/shop-admin/src/app/product/generate-product/promptSearchProduct.ts"
     },
-    "40b6d0d60804bb80235ba04b10bd0e948d77d978d3": {
+    "4097626152576a7cb63c97e45481ef6236f1e87f16": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -120,7 +120,7 @@
       "exportedName": "addProductAction",
       "filename": "code/projects/front/shop-admin/src/app/product/import-from-pdf/action.ts"
     },
-    "404bc5dbe7274eeb3a9b9c769913210a00e6e183df": {
+    "406d385442364b8a9f35f1fc71f3b31f426c776a54": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -132,7 +132,7 @@
       "exportedName": "checkBarcodeAction",
       "filename": "code/projects/front/shop-admin/src/app/product/import-from-pdf/action.ts"
     },
-    "40a932d2d1e6b107b0aec2842417d9e86bdb17f9c6": {
+    "40940bdeb44cee226bd9f7775b05d25dae698b0cbb": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -144,7 +144,7 @@
       "exportedName": "saveGeneratedRecordAction",
       "filename": "code/projects/front/shop-admin/src/app/product/import-from-pdf/action.ts"
     },
-    "6021187fa87f306b734e38fdc9e11ca28323ae9048": {
+    "607e9f12fac9b31ae4cc3dc8f3fa22ba658f8b39d3": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,
@@ -156,7 +156,7 @@
       "exportedName": "suggestCategoryForImportAction",
       "filename": "code/projects/front/shop-admin/src/app/product/import-from-pdf/action.ts"
     },
-    "40a837cf75e2945b02d251da361c8f562bcd473d66": {
+    "40a69360cfeda58bc6e4bdf9394b979c17632e339e": {
       "workers": {
         "app/product/import-from-pdf/page": {
           "moduleId": 42735,

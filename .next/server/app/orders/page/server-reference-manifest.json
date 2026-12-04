@@ -1,6 +1,6 @@
 {
   "node": {
-    "00550290862078992e286e189abab3286dabd29cf9": {
+    "001a231ab9b425d66b1690807f2dcbded90ba01930": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00f97c7a76f70b5e259dadc6bb7019d8829dc940ad": {
+    "00d67805b22214dacb81d4a60dc8f74ffdd26e87c8": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -24,7 +24,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60ee5dcb39883c7ec4df3eec37da02a5c02c92eff2": {
+    "60bb3aed6680f040e6f33d184e5d1032b1037f9db5": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "405fa3903af343343bf5429d60416a18b56711d87b": {
+    "4014f502f6a5b62e0650a922b4e95e099a28451e7f": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "4088a5cf056259812593ecf5ef762b440eeef1e8fd": {
+    "402777d50bd671fdb556beca40785bfcd75a873865": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -60,7 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "403a39348d1939d940da50a04ef6700764310b9d34": {
+    "40bdd26a47d29a80597c696e0f0bc0bd535d35268a": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -72,7 +72,7 @@
       "exportedName": "default",
       "filename": "code/projects/front/shop-admin/src/app/orders/page.tsx"
     },
-    "400142ac0bac717bd49734e3556f99863be936bfb7": {
+    "40e84c595e723b4d3eb63fa8cdbfe58e6c185f8037": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
@@ -84,7 +84,7 @@
       "exportedName": "fetchOrder",
       "filename": "code/projects/front/shop-admin/src/app/orders/action.ts"
     },
-    "7098d553c69d32c8bd5a5006a73925e6c85fc7b047": {
+    "70c7ba488291015969719ce495d1366e9cc4666f5d": {
       "workers": {
         "app/orders/page": {
           "moduleId": 41953,
