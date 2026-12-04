@@ -13,7 +13,8 @@ export default function ImportFromPdfPage() {
         </p>
         <p>
           В PDF обязательно должны быть колонки: <strong>Наименование</strong>,{" "}
-          <strong>Цена</strong>, <strong>Штрих-коды</strong>
+          <strong className={styles.rulesStrong}>Цена</strong>,{" "}
+          <strong className={styles.rulesStrong}>Штрих-коды</strong>
         </p>
       </section>
 

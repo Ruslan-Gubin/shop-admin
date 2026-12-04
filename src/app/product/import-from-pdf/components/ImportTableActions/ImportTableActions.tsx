@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { Button } from "@/shared/ui/button-main/Button";
-import type { CheckItemStatus } from "../../action";
+import type { CheckImportStatus } from "../../action";
 import styles from "./ImportTableActions.module.css";
 
 type Props = {
   id: number;
-  status?: CheckItemStatus;
+  status: CheckImportStatus | "error";
   onGenerate: (id: number) => void;
   onAdd: (id: number) => void;
   disabled: boolean;

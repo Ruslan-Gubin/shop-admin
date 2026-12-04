@@ -1,18 +1,6 @@
 {
   "node": {
-    "000b5f0b5f6329d39e647377720a5bdefdcb698f38": {
-      "workers": {
-        "app/product/info/[id]/page": {
-          "moduleId": 97304,
-          "async": false,
-          "exportedName": "fetchNotificationHeader",
-          "filename": "code/projects/front/shop-admin/src/app/action.ts"
-        }
-      },
-      "exportedName": "fetchNotificationHeader",
-      "filename": "code/projects/front/shop-admin/src/app/action.ts"
-    },
-    "00bb2933e65491d0925f7a0377cb59ae326c560d78": {
+    "008058d591a8a02cb9ae6cb3e0a969d374bc89151c": {
       "workers": {
         "app/product/info/[id]/page": {
           "moduleId": 97304,
@@ -24,7 +12,19 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "608200be3a699ac1fd3ec99296eb1f15463c89232e": {
+    "00f0117080ec9ebdf9158fd1306b3226fc1c5f8949": {
+      "workers": {
+        "app/product/info/[id]/page": {
+          "moduleId": 97304,
+          "async": false,
+          "exportedName": "fetchNotificationHeader",
+          "filename": "code/projects/front/shop-admin/src/app/action.ts"
+        }
+      },
+      "exportedName": "fetchNotificationHeader",
+      "filename": "code/projects/front/shop-admin/src/app/action.ts"
+    },
+    "60bf7b1fe5508a295a5eeb323094236879cad9272c": {
       "workers": {
         "app/product/info/[id]/page": {
           "moduleId": 97304,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "40ed27c199d7d4d6978ec4c055214dce0627d361d2": {
+    "403e88001cad306bf59365076ba7fadf73d9f76873": {
       "workers": {
         "app/product/info/[id]/page": {
           "moduleId": 97304,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "4022e8420925b7c55fdf8695811591a100ee8b528f": {
+    "40af960961819c453106a35627e97a0b88ac37fb05": {
       "workers": {
         "app/product/info/[id]/page": {
           "moduleId": 97304,

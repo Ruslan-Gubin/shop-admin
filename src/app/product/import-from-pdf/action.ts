@@ -21,7 +21,21 @@ const getPdfJson = async (buffer: Buffer) => {
   });
 };
 
-export type CheckItemStatus = "empty" | "error" | "record" | "completed";
+export type CheckImportStatus = "empty" | "record" | "completed";
+
+export type CheckImportItem = {
+  status: CheckImportStatus;
+  product_id: number | null;
+};
+
+export type CheckImportData = Partial<Record<string, CheckImportItem>>;
+
+export type CheckImportPayloadItem = {
+  id: number;
+  name: string;
+  barcode: string;
+  price?: string;
+};
 
 export const uploadAndParsePdfAction = async (file: File): Promise<ImportPdfItem[]> => {
   const arrayBuffer = await file.arrayBuffer();
@@ -30,15 +44,13 @@ export const uploadAndParsePdfAction = async (file: File): Promise<ImportPdfItem
   return parseCatalog(json as Output);
 };
 
-export const checkBarcodeAction = async (barcode_list: { name: string; barcode: string }[]) => {
+export const checkBarcodeAction = async (items: CheckImportPayloadItem[]) => {
   const cookieStore = await cookies();
 
   return await fetchService
-    .post<
-      Record<string, { status: CheckItemStatus; error_message: string; product_id: number | null }>
-    >({
+    .post<CheckImportData>({
       url: "product-source-record/check-import-items",
-      payload: barcode_list,
+      payload: items,
     })
     .then((response) => {
       if (response.tokens) {
@@ -79,8 +91,7 @@ export const suggestCategoryForImportAction = async (
         return {
           category_id: response.answer?.category_id || null,
           create_categories:
-            Array.isArray(response.answer?.create_categories) &&
-            response.answer?.create_categories.length > 0
+            Array.isArray(response.answer?.create_categories) && response.answer?.create_categories.length > 0
               ? response.answer.create_categories
               : [],
         };
