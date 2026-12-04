@@ -207,7 +207,7 @@ export default async function ProductEditPage(searchParams: { params: Promise<{ 
 
         notification = {
           status: "success",
-          message: "Товар удачно изменен",
+          message: "Товар успешно изменен",
         };
       } else {
         notification = {
@@ -218,6 +218,7 @@ export default async function ProductEditPage(searchParams: { params: Promise<{ 
     });
 
     revalidatePath(`/product/edit/${id}`);
+    revalidatePath("/product");
 
     return {
       errors,

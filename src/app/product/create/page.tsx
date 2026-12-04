@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import type { PriceTypeModel } from "@/app/price-types/action";
 import { createProductSpecificationAction, createSpecification } from "@/app/specifications/action";
 import { createProductStock, type WarehouseModel } from "@/app/warehouses/action";
@@ -221,30 +222,10 @@ export default async function CreateProductPage() {
 
         notification = {
           status: "success",
-          message: "Товар удачно добавлен",
+          message: "Товар успешно добавлен",
         };
-        updateValues = {
-          name: "",
-          code: "",
-          brand_name: "",
-          category_id: null,
-          description: "",
-          country: "",
-          product_type: "",
-          equipment: "",
-          weight: "",
-          height: "",
-          length: "",
-          width: "",
-          purchase_price: "",
-          seo_title: "",
-          seo_description: "",
-          slug: "",
-          og_title: "",
-          og_description: "",
-          og_type: "",
-          keywords: "",
-        };
+
+        updateValues = initialValues;
         updateTypesPricesValues = initialPriceTypesValues;
         updateRemains = initialRemains;
       } else {
@@ -254,6 +235,8 @@ export default async function CreateProductPage() {
         };
       }
     });
+
+    revalidatePath("/product");
 
     return {
       errors,

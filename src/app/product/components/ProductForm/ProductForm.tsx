@@ -145,6 +145,10 @@ export const ProductForm = (props: Props) => {
           if (response.updatePhotos) {
             setPhotoValues(response.updatePhotos);
           }
+
+          if (response.notification) {
+            notificationAdapter.add(response.notification.message, response.notification.status);
+          }
         });
     });
   };

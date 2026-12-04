@@ -1,3 +1,0 @@
-module.exports=[19217,a=>{"use strict";var b=a.i(52165),c=a.i(57979),d=a.i(10021);a.s([],98836),a.i(98836),a.s(["001a231ab9b425d66b1690807f2dcbded90ba01930",()=>b.logoutAction,"00d67805b22214dacb81d4a60dc8f74ffdd26e87c8",()=>b.fetchNotificationHeader,"4014f502f6a5b62e0650a922b4e95e099a28451e7f",()=>c.baseFetch,"402777d50bd671fdb556beca40785bfcd75a873865",()=>d.fetchRefreshToken,"60bb3aed6680f040e6f33d184e5d1032b1037f9db5",()=>b.fetchReverseAction],19217)}];
-
-//# sourceMappingURL=06b2_front_shop-admin__next-internal_server_app_transfer_create_page_actions_0vqg6ry.js.map

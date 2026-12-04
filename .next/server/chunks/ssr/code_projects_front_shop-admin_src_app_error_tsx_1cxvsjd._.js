@@ -1,3 +1,0 @@
-module.exports=[54329,a=>{"use strict";var b=a.i(40944);a.s(["default",0,function({error:a,reset:c}){return(0,b.jsxs)("div",{children:[(0,b.jsx)("h2",{children:"Something went wrong!"}),(0,b.jsxs)("p",{children:["Error: ",a.message]}),(0,b.jsx)("button",{type:"button",onClick:()=>c(),children:"Try again"})]})}])}];
-
-//# sourceMappingURL=code_projects_front_shop-admin_src_app_error_tsx_1cxvsjd._.js.map

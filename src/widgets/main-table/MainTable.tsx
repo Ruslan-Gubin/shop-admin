@@ -108,7 +108,11 @@ export const MainTable = <T extends { id: number }>(props: Props<T>) => {
                   )}
                 {cell.type === "avatar" && typeof item[cell.key] === "string" && (
                   <picture>
-                    <img className={styles.avatar} src={item[cell.key] as string} alt="Avatar" />
+                    <img
+                      className={styles.avatar}
+                      src={item[cell.key] as string}
+                      alt="Table element img"
+                    />
                   </picture>
                 )}
               </td>

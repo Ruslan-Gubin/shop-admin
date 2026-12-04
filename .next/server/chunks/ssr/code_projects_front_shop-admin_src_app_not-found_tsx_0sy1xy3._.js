@@ -1,3 +1,0 @@
-module.exports=[87853,a=>{"use strict";var b=a.i(19239),c=a.i(84042);a.s(["default",0,function(){return(0,b.jsxs)("div",{children:[(0,b.jsx)("h2",{children:"Not Found"}),(0,b.jsx)("p",{children:"Could not find requested resource"}),(0,b.jsx)(c.default,{href:"/",children:"Return Home"})]})}])},36122,a=>{a.n(a.i(87853))}];
-
-//# sourceMappingURL=code_projects_front_shop-admin_src_app_not-found_tsx_0sy1xy3._.js.map
