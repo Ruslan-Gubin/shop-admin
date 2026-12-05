@@ -107,6 +107,7 @@ export const ProductForm = (props: Props) => {
   const [remains, setRemains] = useState<RemainsItem[]>([]);
   const [photoValues, setPhotoValues] = useState<PhotoItemForm[]>(props.photos);
   const [generatingFullInfo, setGeneratingFullInfo] = useState(false);
+  const [regeneratingFullInfo, setRegeneratingFullInfo] = useState(false);
   const [fullInfoProduct, setFullInfoProduct] = useState<ProductSourceRecordModel | null>(null);
   const [isFullInfoModalOpen, setIsFullInfoModalOpen] = useState(false);
 
@@ -161,6 +162,58 @@ export const ProductForm = (props: Props) => {
     setValues((prev) => ({ ...prev, category_id: id }));
   };
 
+  const runFullInfoGeneration = async (
+    price: number | null,
+  ): Promise<ProductSourceRecordModel | null> => {
+    const parsedCode = checkBarcodeSchema.safeParse(values.code);
+    const isValidCode = parsedCode.success && parsedCode.data.length > 0;
+
+    const response = await generateProductData(values.name, values.code);
+    const answer = response?.answer;
+    const isGeneratedProduct = typeof answer === "object" && answer !== null;
+
+    if (!isGeneratedProduct) {
+      throw "Не удалось сгенерировать описание для товара";
+    }
+
+    const categories = await suggestCategoryForImportAction(
+      answer.name || "",
+      answer.description || "",
+    );
+
+    const recordPayload = buildRecordPayload({
+      answer,
+      barcode: values.code,
+      price,
+      categories,
+    });
+
+    if (!isValidCode) {
+      const inMemoryRecord: ProductSourceRecordModel = {
+        ...recordPayload,
+        id: 0,
+        createdAt: "",
+        updatedAt: null,
+      };
+
+      setFullInfoProduct(inMemoryRecord);
+      setIsFullInfoModalOpen(true);
+
+      return inMemoryRecord;
+    }
+
+    const saveResponse = await saveGeneratedRecordAction(recordPayload);
+
+    if (saveResponse.status !== "success" || !saveResponse.data) {
+      throw "Не удалось сохранить сгенерированные данные для данного товара";
+    }
+
+    setFullInfoProduct(saveResponse.data);
+    setIsFullInfoModalOpen(true);
+
+    return saveResponse.data;
+  };
+
   const handleGenerateFullInfo = () => {
     setGeneratingFullInfo(true);
 
@@ -169,55 +222,31 @@ export const ProductForm = (props: Props) => {
         if (response.status === "success" && response.data !== null) {
           setFullInfoProduct(response.data);
           setIsFullInfoModalOpen(true);
-        } else {
-          const parsedCode = checkBarcodeSchema.safeParse(values.code);
-          const isValidCode = parsedCode.success && parsedCode.data.length > 0;
-
-          return generateProductData(values.name, values.code).then((response) => {
-            const answer = response?.answer;
-            const isGeneratedProduct = typeof answer === "object" && answer !== null;
-
-            if (!isGeneratedProduct) {
-              throw "Не удалось сгенерировать описание для товара";
-            }
-
-            return suggestCategoryForImportAction(answer.name || "", answer.description || "").then(
-              (categories) => {
-                const recordPayload = buildRecordPayload({
-                  answer,
-                  barcode: values.code,
-                  price: values.purchase_price ? Number(values.purchase_price) : null,
-                  categories,
-                });
-
-                if (!isValidCode) {
-                  setFullInfoProduct({
-                    ...recordPayload,
-                    id: 0,
-                    createdAt: "",
-                    updatedAt: null,
-                  });
-                  setIsFullInfoModalOpen(true);
-                } else {
-                  return saveGeneratedRecordAction(recordPayload).then((saveResponse) => {
-                    if (saveResponse.status !== "success" || !saveResponse.data) {
-                      throw "Не удалось сохранить сгенерированные данные для данного товара";
-                    }
-
-                    setFullInfoProduct(saveResponse.data);
-                    setIsFullInfoModalOpen(true);
-                  });
-                }
-              },
-            );
-          });
+          return null;
         }
+
+        return runFullInfoGeneration(
+          values.purchase_price ? Number(values.purchase_price) : null,
+        );
       })
       .catch((error) => {
         const errorMessage = Error.isError(error) ? error.message : String(error);
         notificationAdapter.add(errorMessage, "error");
       })
       .finally(() => setGeneratingFullInfo(false));
+  };
+
+  const handleRegenerateFullInfo = () => {
+    if (regeneratingFullInfo) return;
+
+    setRegeneratingFullInfo(true);
+
+    runFullInfoGeneration(fullInfoProduct?.price ?? null)
+      .catch((error) => {
+        const errorMessage = Error.isError(error) ? error.message : String(error);
+        notificationAdapter.add(errorMessage, "error");
+      })
+      .finally(() => setRegeneratingFullInfo(false));
   };
 
   const handleCloseFullInfoModal = () => {
@@ -310,6 +339,8 @@ export const ProductForm = (props: Props) => {
         onClose={handleCloseFullInfoModal}
         onApply={handleApplyFullInfo}
         onApplyCategory={handleApplyCategory}
+        onRegenerate={handleRegenerateFullInfo}
+        regenerating={regeneratingFullInfo}
       />
       <section className={styles.addForm}>
         <ProductFormGeneralInfo

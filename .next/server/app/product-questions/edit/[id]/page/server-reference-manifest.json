@@ -1,6 +1,6 @@
 {
   "node": {
-    "008058d591a8a02cb9ae6cb3e0a969d374bc89151c": {
+    "0043c6b4dac6b8295a559e93883fb56a88db27a61f": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -12,7 +12,7 @@
       "exportedName": "logoutAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "00f0117080ec9ebdf9158fd1306b3226fc1c5f8949": {
+    "00cd7d7b35cb200ce7c27029ea7967d7f3a2ab4a5a": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -24,7 +24,7 @@
       "exportedName": "fetchNotificationHeader",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "60bf7b1fe5508a295a5eeb323094236879cad9272c": {
+    "604d023f84557f167cb97bec2ebc24785df4c52aa7": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -36,7 +36,7 @@
       "exportedName": "fetchReverseAction",
       "filename": "code/projects/front/shop-admin/src/app/action.ts"
     },
-    "403e88001cad306bf59365076ba7fadf73d9f76873": {
+    "40d0d08157113c3c1d6c6f3a99146535f8f3537085": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -48,7 +48,7 @@
       "exportedName": "baseFetch",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/baseApi.ts"
     },
-    "40af960961819c453106a35627e97a0b88ac37fb05": {
+    "403050fbdbd6ab951fe90788bd0bec2e0c32fcab6f": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -60,7 +60,7 @@
       "exportedName": "fetchRefreshToken",
       "filename": "code/projects/front/shop-admin/src/shared/fetch-api/utils.ts"
     },
-    "40a46b1ea626ad640bec8a1ee377a0e862f3acfd8f": {
+    "400a079741e860a18e4e783c3e9dd09d96c82b8aa5": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -72,7 +72,7 @@
       "exportedName": "$$RSC_SERVER_ACTION_0",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/edit/[id]/page.tsx"
     },
-    "6085f49eece6cd6499ec7c7af5b53f2df4316a3b05": {
+    "60d5ad1394a9dfcf44e2a19a44d3e0132a9473ad22": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -84,7 +84,7 @@
       "exportedName": "$$RSC_SERVER_ACTION_1",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/edit/[id]/page.tsx"
     },
-    "402bffed6f25268575d6dc8f5d09ab39abb711efca": {
+    "407ffaf3eea88dc7b3c02fad27e1a7cae6770a12bb": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -96,43 +96,7 @@
       "exportedName": "fetchProductQuestionEdit",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
     },
-    "407ecb9f95323eb9909922914af674f9ad9732e126": {
-      "workers": {
-        "app/product-questions/edit/[id]/page": {
-          "moduleId": 25511,
-          "async": false,
-          "exportedName": "fetchProductQuestion",
-          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-        }
-      },
-      "exportedName": "fetchProductQuestion",
-      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-    },
-    "40e6988a04ada323829854d594d916725ae23473b3": {
-      "workers": {
-        "app/product-questions/edit/[id]/page": {
-          "moduleId": 25511,
-          "async": false,
-          "exportedName": "fetchProductCategoriesClient",
-          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-        }
-      },
-      "exportedName": "fetchProductCategoriesClient",
-      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-    },
-    "40e7433c79f1b70a0e319631e9116353bf3919abab": {
-      "workers": {
-        "app/product-questions/edit/[id]/page": {
-          "moduleId": 25511,
-          "async": false,
-          "exportedName": "fetchProductSpecificationsClient",
-          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-        }
-      },
-      "exportedName": "fetchProductSpecificationsClient",
-      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
-    },
-    "40edce88639a8f0cd3bf210880885afd05efa2e45c": {
+    "40827d96fbe26ae80aa281fd6be560db64b65b0ff0": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -144,7 +108,43 @@
       "exportedName": "deleteProductQuestionAction",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
     },
-    "60390b99644edadba3c6eac95cd21b0b42149f5c93": {
+    "409bb7f719913aef402d474c28b99c7972ea3ea3ee": {
+      "workers": {
+        "app/product-questions/edit/[id]/page": {
+          "moduleId": 25511,
+          "async": false,
+          "exportedName": "fetchProductCategoriesClient",
+          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+        }
+      },
+      "exportedName": "fetchProductCategoriesClient",
+      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+    },
+    "40ac38820eb8860499c1c225a2150120a55ef0a684": {
+      "workers": {
+        "app/product-questions/edit/[id]/page": {
+          "moduleId": 25511,
+          "async": false,
+          "exportedName": "fetchProductQuestion",
+          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+        }
+      },
+      "exportedName": "fetchProductQuestion",
+      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+    },
+    "40c1d958a1d57aeab85b495a7b86c07f0d08eba7d0": {
+      "workers": {
+        "app/product-questions/edit/[id]/page": {
+          "moduleId": 25511,
+          "async": false,
+          "exportedName": "fetchProductSpecificationsClient",
+          "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+        }
+      },
+      "exportedName": "fetchProductSpecificationsClient",
+      "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
+    },
+    "600d0db6ecd8a9ab9711b93c95e008411d8665d739": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -156,7 +156,7 @@
       "exportedName": "updateProductQuestionAction",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
     },
-    "607aa0c6f455cca91c4196d4a5fc179589d8598db8": {
+    "606ac77ded91a4ade4c1ec238e123f714ee152adfb": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -168,7 +168,7 @@
       "exportedName": "fetchProductQuestions",
       "filename": "code/projects/front/shop-admin/src/app/product-questions/action.ts"
     },
-    "00736d61cc036e565df5fbf709176d4cdbc7a70bc6": {
+    "00c5bad29f62b369eeeb2bf74aa73954c1a99cefa4": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,
@@ -180,7 +180,7 @@
       "exportedName": "getUnoRouterApiKey",
       "filename": "code/projects/front/shop-admin/src/app/product/generate-product/action.ts"
     },
-    "4036466bbfe17b4db98a802c90627ed10a9720d76d": {
+    "407f1f14d75e788484116dde184ac7cc6eaee0f8c2": {
       "workers": {
         "app/product-questions/edit/[id]/page": {
           "moduleId": 25511,

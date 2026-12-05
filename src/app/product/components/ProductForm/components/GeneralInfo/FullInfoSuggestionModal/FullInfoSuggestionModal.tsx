@@ -3,6 +3,7 @@ import type { CategoryModel } from "@/app/category/action";
 import type { CategorySuggestion, ProductSourceRecordModel } from "@/app/product/action";
 import type { ProductFormPayloadValues } from "@/app/product/create/action";
 import { getCategoryFullPath } from "@/shared/helpers/getCategoryFullPath";
+import { AiSvg } from "@/shared/svg/AiSvg";
 import { Button } from "@/shared/ui/button-main/Button";
 import { Checkbox } from "@/shared/ui/checkbox/Checkbox";
 import { Modal } from "@/shared/ui/modal/Modal";
@@ -197,6 +198,8 @@ type Props = {
   onClose: () => void;
   onApply: (rows: FullInfoRow[]) => void;
   onApplyCategory: (suggestion: CategorySuggestion) => void;
+  onRegenerate: () => void;
+  regenerating: boolean;
 };
 
 export const FullInfoSuggestionModal = (props: Props) => {
@@ -400,10 +403,25 @@ export const FullInfoSuggestionModal = (props: Props) => {
           </div>
         </ModalBody>
         <footer className={styles.footer}>
-          <Button variant="ghost" size="sm" onClick={props.onClose}>
-            Отмена
+          <Button
+            variant="solid"
+            variantColor="teal"
+            size="sm"
+            onClick={props.onRegenerate}
+            disabled={props.regenerating}
+          >
+            <div className="buttonContentIcon">
+              <div>{props.regenerating ? <div className="spinner" /> : <AiSvg />}</div>
+              <p>Повторить</p>
+            </div>
           </Button>
-          <Button variant="solid" variantColor="blue" size="sm" onClick={handleApplyAll}>
+          <Button
+            variant="solid"
+            variantColor="blue"
+            size="sm"
+            onClick={handleApplyAll}
+            disabled={props.regenerating}
+          >
             Применить все
           </Button>
           <Button
@@ -411,9 +429,9 @@ export const FullInfoSuggestionModal = (props: Props) => {
             variantColor="green"
             size="sm"
             onClick={handleApplySelected}
-            disabled={selectedCount === 0}
+            disabled={props.regenerating || selectedCount === 0}
           >
-            Применить выбранные ({selectedCount})
+            Примерить ({selectedCount})
           </Button>
         </footer>
       </ModalContent>
