@@ -49,12 +49,11 @@ export default async function ProductsPage(req: {
         photo_src: formattedPhotoSrc(product?.photos[0]?.url),
       }))
     : [];
-  console.log();
 
   return (
     <section className="page-wrapper">
       {tableData?.tokens && <UpdateToken tokens={tableData.tokens} />}
-      <PageHeader title="Справочник товаров." />
+      <PageHeader title="Справочник товаров!" />
       {tableData.status === "error" && tableData.message && (
         <ErrorAlert message={tableData.message} />
       )}
