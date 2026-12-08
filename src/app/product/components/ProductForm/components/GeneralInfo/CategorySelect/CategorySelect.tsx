@@ -13,6 +13,7 @@ import { SelectCategoryList } from "@/views/SelectCategoryList/SelectCategoryLis
 import { FormInstruction } from "@/widgets/form-instruction/FormInstruction";
 import { CategorySuggestionModal } from "../CategorySuggestionModal/CategorySuggestionModal";
 import styles from "./CategorySelect.module.css";
+import { opencodeGenerate } from "@/shared/llm/opencodeGenerate";
 
 type Props = {
   categories: CategoryModel[];

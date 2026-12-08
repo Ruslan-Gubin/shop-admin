@@ -1,4 +1,9 @@
 export const unoRouterModels = [
+  "gpt-6.1-sol:free",
+  "particle-1:free",
+  "mindshub-air:free",
+  "k-exaone-2.5:free",
+  "solar-mini4:free",
   "gemini-3.6-flash:free", // yes
   "qwen3.6-plus:free", // yes
   "qwen3.8-flash-next:free", // точно нет

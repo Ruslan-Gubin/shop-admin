@@ -1,4 +1,3 @@
-"use server";
 import { revalidatePath } from "next/cache";
 import type { PriceTypeModel } from "@/app/price-types/action";
 import type { ProductSpecificationModel } from "@/app/specifications/action";
@@ -20,6 +19,8 @@ import {
   updateProductStocks,
 } from "./action";
 import styles from "./EditProduct.module.css";
+
+export const instant = false;
 
 export default async function ProductEditPage(searchParams: { params: Promise<{ id: string }> }) {
   const params = await searchParams.params;

@@ -1,4 +1,3 @@
-"use server";
 import { redirect } from "next/navigation";
 import { formattedPhotoSrc } from "@/shared/helpers/formattedPhotoSrc";
 import { getIsLoadMoreDisabled } from "@/shared/helpers/getIsLoadMoreDisabled";
@@ -12,6 +11,8 @@ import {
   type ProductModelTable,
   ProductsTableWrapper,
 } from "./components/ProductsTableWrapper/ProductsTableWrapper";
+
+export const instant = false;
 
 export default async function ProductsPage(req: {
   searchParams: Promise<{ page: string; name?: string }>;

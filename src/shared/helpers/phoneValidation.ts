@@ -85,7 +85,6 @@ export const RF_DEF_CODES = [
 export function normalizePhone(raw: string): string | null {
   const digits = raw.replace(/\D/g, "");
 
-  console.log(/^7\d{10}$/.test(digits) ? digits : null);
   return /^7\d{10}$/.test(digits) ? digits : null;
 }
 

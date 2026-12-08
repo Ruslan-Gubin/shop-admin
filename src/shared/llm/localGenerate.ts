@@ -37,7 +37,6 @@ export const localGenerate = async (prompt: string) => {
 
       if (!Object.hasOwn(json, "answer")) throw emptyAnswerErrorText;
 
-      console.log("Ответ локальной модели: gemma-4-E2B_q4_0-it");
       return json;
     })
     .catch((error) => {

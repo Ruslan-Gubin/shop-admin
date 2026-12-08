@@ -36,6 +36,7 @@ export default async function RootLayout(
           <header className={styles.layoutHeader}>
             <Header logoutAction={logoutAction} />
           </header>
+
           <main className={styles.layoutMain}>{props.children}</main>
         </aside>
       </body>

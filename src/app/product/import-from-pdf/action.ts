@@ -6,7 +6,7 @@ import { promptCategoryFromProduct } from "@/app/product/prompt";
 import { fetchService } from "@/shared/fetch-api";
 import { type ImportPdfItem, parseCatalog } from "@/shared/helpers/parse-catalog";
 import { updateTokensInAction } from "@/shared/helpers/updateCookieAction";
-import { generateAnswer } from "@/shared/llm/generateAnswer";
+import { generateAnswer, type LLMUnavailable } from "@/shared/llm/generateAnswer";
 import type { CategorySuggestion, ProductModel, ProductSourceRecordModel } from "../action";
 
 const pdfParser = new PDFParser();
@@ -79,14 +79,15 @@ export const addProductAction = async (barcode: string) => {
 export const suggestCategoryForImportAction = async (
   name: string,
   description: string,
-): Promise<CategorySuggestion> => {
+  initUnavailable?: Partial<LLMUnavailable>,
+): Promise<CategorySuggestion & { unavailable: LLMUnavailable }> => {
   return fetchCategories().then((response) => {
     return promptCategoryFromProduct({
       name,
       description,
       categories: response?.data || [],
     })
-      .then((prompt) => generateAnswer<CategorySuggestion>(prompt))
+      .then((prompt) => generateAnswer<CategorySuggestion>(prompt, initUnavailable))
       .then((response) => {
         return {
           category_id: response.answer?.category_id || null,
@@ -94,6 +95,7 @@ export const suggestCategoryForImportAction = async (
             Array.isArray(response.answer?.create_categories) && response.answer?.create_categories.length > 0
               ? response.answer.create_categories
               : [],
+          unavailable: response.unavailable,
         };
       });
   });

@@ -18,6 +18,7 @@ import {
 } from "@/app/product/import-from-pdf/action";
 import type { SpecificationModel } from "@/app/specifications/action";
 import { getCategoryFullPath } from "@/shared/helpers/getCategoryFullPath";
+import { getLLMUnavailable, mergeLLMUnavailable } from "@/shared/llm/generateAnswer";
 import { Button } from "@/shared/ui/button-main/Button";
 import { notificationAdapter } from "@/stores/notification/adapter";
 import type { PhotoItem, PhotoItemForm } from "../../action";
@@ -179,7 +180,10 @@ export const ProductForm = (props: Props) => {
     const categories = await suggestCategoryForImportAction(
       answer.name || "",
       answer.description || "",
+      getLLMUnavailable(),
     );
+
+    mergeLLMUnavailable(categories.unavailable);
 
     const recordPayload = buildRecordPayload({
       answer,
@@ -225,9 +229,7 @@ export const ProductForm = (props: Props) => {
           return null;
         }
 
-        return runFullInfoGeneration(
-          values.purchase_price ? Number(values.purchase_price) : null,
-        );
+        return runFullInfoGeneration(values.purchase_price ? Number(values.purchase_price) : null);
       })
       .catch((error) => {
         const errorMessage = Error.isError(error) ? error.message : String(error);

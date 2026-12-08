@@ -4,6 +4,7 @@ import { buildRecordPayload } from "@/app/product/generate-product/buildRecordPa
 import { generateProductData } from "@/app/product/generate-product/generateProductData";
 import { getErrorMessage } from "@/shared/helpers/getErrorMessage";
 import type { ImportPdfItem } from "@/shared/helpers/parse-catalog";
+import { getLLMUnavailable, mergeLLMUnavailable } from "@/shared/llm/generateAnswer";
 import { Button } from "@/shared/ui/button-main/Button";
 import { notificationAdapter } from "@/stores/notification/adapter";
 import {
@@ -140,25 +141,29 @@ export const ImportForm = () => {
           throw generationErrorMessage;
         }
 
-        return suggestCategoryForImportAction(answer.name || "", answer.description || "").then(
-          (categories) => {
-            return saveGeneratedRecordAction(
-              buildRecordPayload({
-                answer,
-                barcode: row.barcode,
-                price: row.price ? Number(Number(row.price).toFixed()) : null,
-                categories,
-              }),
-            ).then((saveResponse) => {
-              if (saveResponse.status !== "success") {
-                throw "Не удалось сохранить сгенерированные данные для данного товара";
-              }
+        return suggestCategoryForImportAction(
+          answer.name || "",
+          answer.description || "",
+          getLLMUnavailable(),
+        ).then((categories) => {
+          mergeLLMUnavailable(categories.unavailable);
 
-              updateRow(id, { status: "record", error_message: "", product_id: null });
-              notificationAdapter.add("Информация о товаре успешно сгенерирована", "success");
-            });
-          },
-        );
+          return saveGeneratedRecordAction(
+            buildRecordPayload({
+              answer,
+              barcode: row.barcode,
+              price: row.price ? Number(Number(row.price).toFixed()) : null,
+              categories,
+            }),
+          ).then((saveResponse) => {
+            if (saveResponse.status !== "success") {
+              throw "Не удалось сохранить сгенерированные данные для данного товара";
+            }
+
+            updateRow(id, { status: "record", error_message: "", product_id: null });
+            notificationAdapter.add("Информация о товаре успешно сгенерирована", "success");
+          });
+        });
       })
       .catch((error) => {
         const message = getErrorMessage(error, generationErrorMessage);
@@ -236,7 +241,11 @@ export const ImportForm = () => {
         const categories = await suggestCategoryForImportAction(
           answer.name || "",
           answer.description || "",
+          getLLMUnavailable(),
         );
+
+        mergeLLMUnavailable(categories.unavailable);
+
         const saveResponse = await saveGeneratedRecordAction(
           buildRecordPayload({
             answer,
