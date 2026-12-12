@@ -279,7 +279,7 @@ export const MainMobileTable = <T extends { id: number }>(props: Props<T>) => {
               ))}
             </ul>
           }
-          actions={<>{props.actions && <ActionsMenu actions={props.actions} item={item} />}</>}
+          actions={props.actions && <ActionsMenu actions={props.actions} item={item} />}
         />
       ))}
       <LoadMoreObserver
